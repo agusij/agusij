@@ -87,40 +87,45 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 
 ## 🚀 Featured Projects
 
-### ✈️ Flight Fare Explorer
+### ✈️ [Flight Fare Explorer](https://github.com/agusij/flight-dashboard-analysis)
 
-An interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB, Jupyter, and Streamlit. I audited public BTS ticket data, explored routes on an interactive map, and compared airline fares and taxes by booking window.
+Interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB, Jupyter, and Streamlit.
 
-Try **JFK → LAX** to see how applying the same booking-window mix narrowed the August 2026 mean fare gap between Delta and JetBlue from $224.79 to $190.09.
+- Audited and cleaned public BTS ticket data for route and airline comparisons.
+- Built an interactive route map and compared fares and taxes by booking window.
+- Found that applying the same booking-window mix narrowed the August 2026 JFK → LAX mean fare gap between Delta and JetBlue from $224.79 to $190.09.
 
-[Live dashboard](https://agusij-flight-fare-explorer.streamlit.app/) · [Code and notebooks](https://github.com/agusij/flight-dashboard-analysis)
+[Open the live dashboard](https://agusij-flight-fare-explorer.streamlit.app/) and select **Try JFK → LAX** to see the comparison.
 
 ### 🏠 [Airbnb Data Analysis](https://github.com/agusij/airbnb_eda)
 
-Exploratory analysis of Airbnb listings from [Inside Airbnb](http://insideairbnb.com/get-the-data.html). Visualizing pricing patterns, availability, and top neighborhoods.
+Exploratory analysis of Sydney listings using [Inside Airbnb](http://insideairbnb.com/get-the-data.html) data.
+
+- Explored pricing patterns across listings.
+- Visualized listing availability.
+- Compared neighborhoods to see how listings vary by location.
 
 ### 🧠 [Customer Churn Prediction (Python + ML)](https://github.com/agusij/customer_churn)
 
-End-to-end churn prediction project including:
-- Exploratory Data Analysis (EDA)
-- Feature engineering
-- Class imbalance handling with **SMOTE**
-- Random Forest model
-- Feature importance and business interpretation
+End-to-end machine learning project for predicting telecom customer churn.
+
+- Explored customer data and engineered features for the model.
+- Addressed class imbalance with **SMOTE** and trained a **Random Forest** model.
+- Used feature importance to interpret the model for business stakeholders.
 
 ### 📈 [Multi-Asset ETF Analysis (Python)](https://github.com/agusij/stock_analysis)
 
-Professional-grade financial analysis using **SPY, QQQ, GLD, and VIX** ETFs:
-- Data cleaning & normalization
-- Performance comparison
-- KPI summaries
-- Moving averages & trend analysis  
+Financial analysis of SPY, QQQ, and GLD alongside the VIX volatility index using `yfinance`, `pandas`, `matplotlib`, and `seaborn`.
 
-🐍 Built with `yfinance`, `pandas`, `matplotlib`, and `seaborn`
+- Cleaned and normalized market data to compare performance across assets.
+- Summarized returns and volatility with performance indicators.
+- Used moving averages to visualize price trends.
 
+---
 
-### 📊 **Power BI Dashboards – Finance / Sales / Logistics / HR**
-*(Coming Soon)*  
+## 📊 Upcoming Projects
+
+**Power BI Dashboards – Finance / Sales / Logistics / HR**  
 Interactive dashboards focused on KPI tracking, trend analysis, and executive-ready insights.
 
 ---
