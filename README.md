@@ -35,6 +35,7 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 | Project | Focus |
 | --- | --- |
 | [Flight Fare Explorer](#project-flight-fare-explorer) | Airline fares, taxes, and route benchmarking · [Live demo](https://agusij-flight-fare-explorer.streamlit.app/) |
+| [Warehouse Fulfillment Analytics](#project-warehouse-fulfillment) | On-time, in-full delivery by warehouse and carrier · [Sample scorecard](https://github.com/agusij/warehouse-fulfillment-analytics/blob/main/demo-report.md) |
 | [Airbnb Data Analysis](#project-airbnb-data-analysis) | Sydney listing prices and availability |
 | [Customer Churn Prediction](#project-customer-churn-prediction) | Telecom churn modeling and feature importance |
 | [Multi-Asset ETF Analysis](#project-multi-asset-etf-analysis) | Market returns, volatility, and price trends |
@@ -84,6 +85,18 @@ Interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB,
 - Found that applying the same booking-window mix narrowed the August 2026 JFK → LAX mean fare gap between Delta and JetBlue from $224.79 to $190.09.
 
 [Open the live dashboard](https://agusij-flight-fare-explorer.streamlit.app/) and select **Try JFK → LAX** to see the comparison.
+
+<a name="project-warehouse-fulfillment"></a>
+
+### [Warehouse Fulfillment Analytics](https://github.com/agusij/warehouse-fulfillment-analytics)
+
+A Python and SQLite case study on on-time, in-full (OTIF) delivery using 1,500 synthetic orders.
+
+- Built a reproducible delivery scorecard by warehouse and carrier.
+- Defined the reporting cutoff and classified missed deliveries as late, short, late and short, or undelivered.
+- Identified the South warehouse as the first place to investigate in the March scenario. It accounted for 136 of 284 missed orders.
+
+[View the sample scorecard](https://github.com/agusij/warehouse-fulfillment-analytics/blob/main/demo-report.md)
 
 <a name="project-airbnb-data-analysis"></a>
 
