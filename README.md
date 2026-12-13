@@ -34,7 +34,7 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 
 | Project | Focus |
 | --- | --- |
-| [Flight Fare Explorer](#project-flight-fare-explorer) | Airline fares, taxes, and route benchmarking |
+| [Flight Fare Explorer](#project-flight-fare-explorer) | Airline fares, taxes, and route benchmarking · [Live demo](https://agusij-flight-fare-explorer.streamlit.app/) |
 | [Airbnb Data Analysis](#project-airbnb-data-analysis) | Sydney listing prices and availability |
 | [Customer Churn Prediction](#project-customer-churn-prediction) | Telecom churn modeling and feature importance |
 | [Multi-Asset ETF Analysis](#project-multi-asset-etf-analysis) | Market returns, volatility, and price trends |
