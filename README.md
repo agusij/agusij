@@ -87,6 +87,14 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 
 ## 🚀 Featured Projects
 
+### ✈️ Flight Fare Explorer
+
+An interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB, Jupyter, and Streamlit. I audited public BTS ticket data, explored routes on an interactive map, and compared airline fares and taxes by booking window.
+
+Try **JFK → LAX** to see how applying the same booking-window mix narrowed the August 2026 mean fare gap between Delta and JetBlue from $224.79 to $190.09.
+
+[Live dashboard](https://agusij-flight-fare-explorer.streamlit.app/) · [Code and notebooks](https://github.com/agusij/flight-dashboard-analysis)
+
 ### 🏠 [Airbnb Data Analysis](https://github.com/agusij/airbnb_eda)
 
 Exploratory analysis of Airbnb listings from [Inside Airbnb](http://insideairbnb.com/get-the-data.html). Visualizing pricing patterns, availability, and top neighborhoods.
