@@ -1,4 +1,4 @@
-# 👋 Hi there! I'm Agustín
+# Hi there! I'm Agustín
 
 <!-- Tech stack badges -->
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
@@ -22,7 +22,7 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
 I’m a Data Analyst with hands-on experience across **analytics, finance, logistics, and operations**, focused on transforming complex datasets into clear, actionable insights for stakeholders.
 
@@ -41,7 +41,7 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 **Data Analyst / Business Intelligence Consultant**
 
@@ -53,54 +53,29 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 🧩 Languages & Querying
-- **Python**, **SQL**, **DAX**
-
-### 📊 Data Analysis & Visualization
-- Pandas, NumPy, OpenPyXL, Datetime, Regex  
-- Matplotlib, Seaborn, Plotly  
-
-### 🧠 Machine Learning
-- Scikit-learn  
-- XGBoost *(basic)*
-
-### 📈 BI & Dashboards
-- **Power BI**
-- Tableau
-- AWS QuickSight
-- Looker Studio
-
-### ⚙️ ETL & Data Wrangling
-- Python (Pandas-based pipelines)
-- Power Query
-
-### ☁️ Cloud & Databases
-- Azure
-- AWS (S3)
-- PostgreSQL, MySQL
-
-### 🧰 Tools
-- Git & GitHub
-- Jupyter Notebooks
-- Excel (advanced)
-- Markdown
-- Visual Studio Code
+| Area | Tools |
+| --- | --- |
+| **BI & reporting** | Power BI, DAX, Power Query, Tableau, AWS QuickSight, Looker Studio, Excel |
+| **Data analysis & visualization** | Python, SQL, pandas, NumPy, OpenPyXL, Matplotlib, Seaborn, Plotly, Streamlit |
+| **Machine learning** | scikit-learn, XGBoost (basic) |
+| **Databases & cloud** | PostgreSQL, MySQL, DuckDB, Azure, AWS S3 |
+| **Development** | Git, GitHub, Jupyter, VS Code |
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 - 🏅 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <a name="project-flight-fare-explorer"></a>
 
-### ✈️ [Flight Fare Explorer](https://github.com/agusij/flight-dashboard-analysis)
+### [Flight Fare Explorer](https://github.com/agusij/flight-dashboard-analysis)
 
 Interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB, Jupyter, and Streamlit.
 
@@ -112,7 +87,7 @@ Interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB,
 
 <a name="project-airbnb-data-analysis"></a>
 
-### 🏠 [Airbnb Data Analysis](https://github.com/agusij/airbnb_eda)
+### [Airbnb Data Analysis](https://github.com/agusij/airbnb_eda)
 
 Exploratory analysis of Sydney listings using [Inside Airbnb](http://insideairbnb.com/get-the-data.html) data.
 
@@ -122,7 +97,7 @@ Exploratory analysis of Sydney listings using [Inside Airbnb](http://insideairbn
 
 <a name="project-customer-churn-prediction"></a>
 
-### 🧠 [Customer Churn Prediction (Python + ML)](https://github.com/agusij/customer_churn)
+### [Customer Churn Prediction (Python + ML)](https://github.com/agusij/customer_churn)
 
 End-to-end machine learning project for predicting telecom customer churn.
 
@@ -132,7 +107,7 @@ End-to-end machine learning project for predicting telecom customer churn.
 
 <a name="project-multi-asset-etf-analysis"></a>
 
-### 📈 [Multi-Asset ETF Analysis (Python)](https://github.com/agusij/stock_analysis)
+### [Multi-Asset ETF Analysis (Python)](https://github.com/agusij/stock_analysis)
 
 Financial analysis of SPY, QQQ, and GLD alongside the VIX volatility index using `yfinance`, `pandas`, `matplotlib`, and `seaborn`.
 
@@ -142,21 +117,21 @@ Financial analysis of SPY, QQQ, and GLD alongside the VIX volatility index using
 
 ---
 
-## 📊 Upcoming Projects
+## Upcoming Projects
 
 **Power BI Dashboards – Finance / Sales / Logistics / HR**  
 Interactive dashboards focused on KPI tracking, trend analysis, and executive-ready insights.
 
 ---
 
-## 🎓 Currently Learning
+## Currently Learning
 - Python for Data Science & ML (Improving)
 - React+Django for portfolio web development
 - Swedish 🇸🇪
 
 ---
 
-## 🌐 Connect with Me
+## Connect with Me
 - GitHub: [github.com/agusij](https://github.com/agusij)
 - LinkedIn: [linkedin.com/in/aijaureguiberry](https://www.linkedin.com/in/aijaureguiberry)
 
