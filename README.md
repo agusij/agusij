@@ -30,6 +30,17 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 
 ---
 
+## Project Highlights
+
+| Project | Focus |
+| --- | --- |
+| [Flight Fare Explorer](#project-flight-fare-explorer) | Airline fares, taxes, and route benchmarking |
+| [Airbnb Data Analysis](#project-airbnb-data-analysis) | Sydney listing prices and availability |
+| [Customer Churn Prediction](#project-customer-churn-prediction) | Telecom churn modeling and feature importance |
+| [Multi-Asset ETF Analysis](#project-multi-asset-etf-analysis) | Market returns, volatility, and price trends |
+
+---
+
 ## 💼 Professional Experience
 
 **Data Analyst / Business Intelligence Consultant**
@@ -87,6 +98,8 @@ I work comfortably across the full analytics lifecycle: **data extraction, clean
 
 ## 🚀 Featured Projects
 
+<a name="project-flight-fare-explorer"></a>
+
 ### ✈️ [Flight Fare Explorer](https://github.com/agusij/flight-dashboard-analysis)
 
 Interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB, Jupyter, and Streamlit.
@@ -97,6 +110,8 @@ Interactive dashboard for U.S. nonstop, one-way fares built with Python, DuckDB,
 
 [Open the live dashboard](https://agusij-flight-fare-explorer.streamlit.app/) and select **Try JFK → LAX** to see the comparison.
 
+<a name="project-airbnb-data-analysis"></a>
+
 ### 🏠 [Airbnb Data Analysis](https://github.com/agusij/airbnb_eda)
 
 Exploratory analysis of Sydney listings using [Inside Airbnb](http://insideairbnb.com/get-the-data.html) data.
@@ -105,6 +120,8 @@ Exploratory analysis of Sydney listings using [Inside Airbnb](http://insideairbn
 - Visualized listing availability.
 - Compared neighborhoods to see how listings vary by location.
 
+<a name="project-customer-churn-prediction"></a>
+
 ### 🧠 [Customer Churn Prediction (Python + ML)](https://github.com/agusij/customer_churn)
 
 End-to-end machine learning project for predicting telecom customer churn.
@@ -112,6 +129,8 @@ End-to-end machine learning project for predicting telecom customer churn.
 - Explored customer data and engineered features for the model.
 - Addressed class imbalance with **SMOTE** and trained a **Random Forest** model.
 - Used feature importance to interpret the model for business stakeholders.
+
+<a name="project-multi-asset-etf-analysis"></a>
 
 ### 📈 [Multi-Asset ETF Analysis (Python)](https://github.com/agusij/stock_analysis)
 
